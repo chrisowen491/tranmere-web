@@ -185,7 +185,7 @@ export async function queryFantasyRankingRows(
            WHEN Players.position = 'Goalkeeper' THEN 'Goalkeeper'
            WHEN Players.position IN ('Central Defender', 'Full Back', 'Left Back', 'Right Back', 'Sweeper') THEN 'Defender'
            WHEN Players.position IN ('Central Midfielder', 'Defensive Midfield', 'Attacking Midfield', 'Right Midfield', 'Left Midfield', 'Wing Half', 'Winger') THEN 'Midfielder'
-           WHEN Players.position IN ('Striker', 'Inside Forward', 'Outside Left') THEN 'Forward'
+           WHEN Players.position IN ('Striker', 'Inside Forward', 'Outside Left', 'Outside Right') THEN 'Forward'
            ELSE 'Unclassified'
          END AS fantasy_position,
          COALESCE(appearance_totals.appearances, 0) AS appearances,
