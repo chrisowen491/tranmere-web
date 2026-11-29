@@ -1,0 +1,8 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <g id="collar" fill="#15182a" stroke="#10121d" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M207 318l20 12 30 23 27-24 22-10-19 40-30 28-31-28z"/>
+    <path d="M211 303q-9 3-16 15l-17 34q24 5 52-10l10 4q-22-19-29-43zm89 0q9 3 16 15l17 34q-24 5-52-10l-10 4q22-19 29-43z"/>
+    <circle cx="226" cy="351" r="2.8" fill="#adb1b0"/>
+    <circle cx="285" cy="351" r="2.8" fill="#adb1b0"/>
+  </g>
+</svg>

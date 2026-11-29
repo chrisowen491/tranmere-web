@@ -1,0 +1,6 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <g id="hair-nineties-split-feathered-fringe">
+    <path fill="#HAIR" d="M159 99c-5-25 4-44 20-54 15-19 46-28 75-26 24-2 44 6 56 18 30 4 47 23 46 51l-7 46-12 4-3-25c-7-23-24-29-37-43l1 17-6 13-2-25c-9-9-18-13-26-14-11 16-26 26-34 42l-5-17-12 10 3-14c-17 9-30 22-38 43l-13 13z"/>
+    <path d="M177 76q30-35 77-42m-52 36q34-30 72-31m-46 43q21-24 43-31m17-14q27 8 42 28m-31-17q29 16 40 43m-10-37q16 15 17 30" fill="none" stroke="#HIGHLIGHTS" stroke-width="3" stroke-linecap="round" opacity=".48"/>
+  </g>
+</svg>

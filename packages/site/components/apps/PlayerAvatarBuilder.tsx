@@ -328,6 +328,18 @@ export function PlayerAvatarBuilder() {
                       <option value="nineties-feathered-centre-part">
                         90s feathered centre-part
                       </option>
+                      <option value="nineties-split-feathered-fringe">
+                        90s split feathered fringe
+                      </option>
+                      <option value="nineties-diagonal-crop">
+                        90s diagonal crop
+                      </option>
+                      <option value="nineties-textured-short-sweep">
+                        90s textured short sweep
+                      </option>
+                      <option value="nineties-voluminous-split-sweep">
+                        90s voluminous split sweep
+                      </option>
                     </optgroup>
                     <optgroup label="Special Styles">
                       <option>dreads</option>
