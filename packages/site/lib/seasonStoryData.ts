@@ -84,7 +84,9 @@ function positionGroup(position?: string | null) {
   if (
     normalized.includes("defender") ||
     normalized.includes("full back") ||
-    normalized.includes("fullback")
+    normalized.includes("fullback") ||
+    normalized === "left back" ||
+    normalized === "right back"
   ) {
     return "defence";
   }
@@ -135,10 +137,19 @@ export function buildMostUsedXi(players: PlayerStatisticsView[]) {
       midfield.filter((player) => player.profile.position === "Winger"),
       midfield.filter((player) => player.profile.position !== "Winger"),
     ),
-    arrangeWidePlayers(
-      defence.filter((player) => player.profile.position === "Full Back"),
-      defence.filter((player) => player.profile.position !== "Full Back"),
-    ),
+    [
+      ...defence.filter((player) => player.profile.position === "Left Back"),
+      ...arrangeWidePlayers(
+        defence.filter((player) => player.profile.position === "Full Back"),
+        defence.filter(
+          (player) =>
+            !["Full Back", "Left Back", "Right Back"].includes(
+              player.profile.position ?? "",
+            ),
+        ),
+      ),
+      ...defence.filter((player) => player.profile.position === "Right Back"),
+    ],
     goalkeeper,
   ];
 }
