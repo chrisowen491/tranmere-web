@@ -1,0 +1,21 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="thirties-receding-temples-scalp">
+      <path d="M164.17 141V99.79c0-30.66 40.78-55.5 91.08-55.5s91.01 24.84 91.01 55.5V141z"/>
+    </clipPath>
+    <radialGradient id="thirties-receding-temples-crown">
+      <stop stop-color="#HAIR" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#HAIR" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="thirties-receding-temples-sides" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="123">
+      <stop stop-color="#HAIR" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#HAIR" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#HAIR"/>
+    </linearGradient>
+  </defs>
+  <g id="hair-thirties-receding-temples" clip-path="url(#thirties-receding-temples-scalp)">
+    <ellipse cx="255" cy="44" rx="51" ry="23" fill="url(#thirties-receding-temples-crown)"/>
+    <path d="M164 140v-39c0-19 11-36 29-47-13 16-18 34-17 49 0 9 2 14 6 13-4 10-10 18-18 24zm183 0v-39c0-19-11-36-29-47 13 16 18 34 17 49 0 9-2 14-6 13 4 10 10 18 18 24z" fill="url(#thirties-receding-temples-sides)"/>
+    <path d="M169 115q0-15 4-29m169 29q0-15-4-29" fill="none" stroke="#HIGHLIGHTS" stroke-width="2" stroke-linecap="round" opacity=".34"/>
+  </g>
+</svg>

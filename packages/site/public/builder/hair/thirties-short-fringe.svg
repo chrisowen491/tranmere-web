@@ -1,0 +1,6 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <g id="hair-thirties-short-fringe">
+    <path fill="#HAIR" d="M163 98c-1-32 29-54 64-59 25-5 57-4 78 4 27 9 44 27 44 53l-4 38-12-25-6-17c-20 6-41 9-64 8l-15 5 4-7-23 6 5-7-23 3c-11 1-20 0-27-4l-16 37z"/>
+    <path d="M181 77c15-15 36-22 59-24m-37 31c23-11 48-14 75-11m-24-25c27-1 51 7 69 21" fill="none" stroke="#HIGHLIGHTS" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+  </g>
+</svg>

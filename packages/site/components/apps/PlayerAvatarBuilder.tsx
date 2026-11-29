@@ -202,6 +202,33 @@ export function PlayerAvatarBuilder() {
                       <option value="thirties-balding">
                         30s balding
                       </option>
+                      <option value="thirties-brushed-back">
+                        30s brushed back
+                      </option>
+                      <option value="thirties-short-fringe">
+                        30s short fringe
+                      </option>
+                      <option value="thirties-receding-temples">
+                        30s receding temples
+                      </option>
+                      <option value="thirties-raised-quiff">
+                        30s raised quiff
+                      </option>
+                      <option value="thirties-low-side-sweep">
+                        30s low side sweep
+                      </option>
+                      <option value="thirties-close-crop">
+                        30s close crop
+                      </option>
+                      <option value="thirties-flat-comb-over">
+                        30s flat comb-over
+                      </option>
+                      <option value="thirties-raised-front-wave">
+                        30s raised front wave
+                      </option>
+                      <option value="thirties-temple-fringe">
+                        30s temple fringe
+                      </option>
                     </optgroup>
                     <optgroup label="60s Styles">
                       <option value="sixties-classic-side-part">
