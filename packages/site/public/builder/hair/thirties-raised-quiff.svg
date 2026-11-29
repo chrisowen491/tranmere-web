@@ -1,5 +1,5 @@
 <svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
-  <g id="hair-thirties-raised-quiff">
+  <g id="hair-thirties-raised-quiff" transform="translate(255.25 0) scale(1.045 1) translate(-255.25 0)">
     <path fill="#HAIR" d="M163 98c-1-26 9-43 22-53 20-15 40-20 63-18 23 1 39-2 59-12-1 11-5 19-12 26 31 3 53 24 54 56l-4 40-11-25-8-22c-19-4-30-15-42-21-26 4-55 13-92 11l-13 18-13 39z"/>
     <path d="M184 70c22-22 50-28 84-27m-68 31c27-5 56-10 83-23m20 2c15 5 26 15 33 27" fill="none" stroke="#HIGHLIGHTS" stroke-width="3" stroke-linecap="round" opacity=".48"/>
   </g>

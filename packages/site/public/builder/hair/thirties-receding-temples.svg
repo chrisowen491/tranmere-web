@@ -13,7 +13,7 @@
       <stop offset="1" stop-color="#HAIR"/>
     </linearGradient>
   </defs>
-  <g id="hair-thirties-receding-temples" clip-path="url(#thirties-receding-temples-scalp)">
+  <g id="hair-thirties-receding-temples" transform="translate(255.25 0) scale(1.045 1) translate(-255.25 0)" clip-path="url(#thirties-receding-temples-scalp)">
     <ellipse cx="255" cy="44" rx="51" ry="23" fill="url(#thirties-receding-temples-crown)"/>
     <path d="M164 140v-39c0-19 11-36 29-47-13 16-18 34-17 49 0 9 2 14 6 13-4 10-10 18-18 24zm183 0v-39c0-19-11-36-29-47 13 16 18 34 17 49 0 9-2 14-6 13 4 10 10 18 18 24z" fill="url(#thirties-receding-temples-sides)"/>
     <path d="M169 115q0-15 4-29m169 29q0-15-4-29" fill="none" stroke="#HIGHLIGHTS" stroke-width="2" stroke-linecap="round" opacity=".34"/>
