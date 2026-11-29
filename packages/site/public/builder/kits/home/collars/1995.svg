@@ -1,3 +1,9 @@
 <svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
-  <use href="#full-collar" style="--collar: #0000ff;--collar-base: #007f00;" />
-</svg>   
+  <g id="collar" stroke-linejoin="round">
+    <path d="M218 333q37 14 76 0l-38 45z" fill="#168354"/>
+    <path d="M210 333l46 38 46-38-30 53h-30z" fill="#28319c" stroke="#fffefa" stroke-width="3"/>
+    <path d="M211 301q-12 8-18 26l-3 14q24 5 41 0-14-15-20-40zm90 0q12 8 18 26l3 14q-24 5-41 0 14-15 20-40z" fill="#28319c"/>
+    <path d="M203 308q-9 13-11 33m117-33q9 13 11 33" fill="none" stroke="#fffefa" stroke-width="2.8"/>
+    <path d="M206 307q-9 15-10 35m110-35q9 15 10 35" fill="none" stroke="#168354" stroke-width="1.6"/>
+  </g>
+</svg>

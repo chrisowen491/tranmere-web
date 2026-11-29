@@ -1,4 +1,9 @@
- <svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
-  <use href="#button-collar" style="--collar: #0000ff;--collar-base: #ffffff;--stripe1:#0000ff;--stripe2:#0000ff" />
-</svg>  
-
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <g id="collar">
+    <path d="M224 347h64l-13 26h-38z" fill="#fffefa"/>
+    <path d="M212 299q-5 9-15 17c-9 9-11 21-10 34q15 0 33 4l29-8c-17-8-32-23-37-47zm88 0q5 9 15 17c9 9 11 21 10 34q-15 0-33 4l-29-8c17-8 32-23 37-47z" fill="#28319c"/>
+    <path d="M195 348q22 3 44-4m78 4q-22 3-44-4" fill="none" stroke="#1d1f69" stroke-width="1.4"/>
+    <circle cx="256" cy="356" r="4" fill="#22275e"/>
+    <circle cx="255" cy="355" r="1" fill="#606393"/>
+  </g>
+</svg>

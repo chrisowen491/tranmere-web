@@ -84,6 +84,7 @@ export const AVATAR_KIT_OPTIONS = [
   { value: '1994A', label: '1994-95 Away' },
   { value: '1993', label: '1993-95 Home' },
   { value: '1993A', label: '1993-95 Away' },
+  { value: '1993gk', label: '1993-95 GK' },
   { value: '1992A', label: '1992-93 Away' },
   { value: '1991gk', label: '1991-93 GK' },
   { value: '1991gkA', label: '1991-93 GK Purple' },
