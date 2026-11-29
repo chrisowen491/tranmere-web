@@ -229,6 +229,9 @@ export function PlayerAvatarBuilder() {
                       <option value="thirties-temple-fringe">
                         30s temple fringe
                       </option>
+                      <option value="thirties-curled-side-sweep">
+                        30s curled side sweep
+                      </option>
                     </optgroup>
                     <optgroup label="60s Styles">
                       <option value="sixties-classic-side-part">
@@ -243,6 +246,33 @@ export function PlayerAvatarBuilder() {
                       <option value="sixties-crew-cut">60s crew cut</option>
                       <option value="sixties-ivy-league">60s Ivy League</option>
                       <option value="sixties-wavy-crop">60s wavy crop</option>
+                      <option value="sixties-swept-forelock">
+                        60s swept forelock
+                      </option>
+                      <option value="sixties-tousled-fringe">
+                        60s tousled fringe
+                      </option>
+                      <option value="sixties-high-brush-back">
+                        60s high brush-back
+                      </option>
+                      <option value="sixties-short-side-brush">
+                        60s short side brush
+                      </option>
+                      <option value="sixties-full-wavy-fringe">
+                        60s full wavy fringe
+                      </option>
+                      <option value="sixties-receding-side-part">
+                        60s receding side part
+                      </option>
+                      <option value="sixties-deep-side-part">
+                        60s deep side part
+                      </option>
+                      <option value="sixties-short-uneven-fringe">
+                        60s short uneven fringe
+                      </option>
+                      <option value="sixties-bald-crown-side-hair">
+                        60s bald crown with side hair
+                      </option>
                     </optgroup>
                     <optgroup label="70s Styles">
                       <option>big-seventies</option>

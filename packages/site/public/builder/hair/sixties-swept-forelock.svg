@@ -1,0 +1,6 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <g id="hair-sixties-swept-forelock">
+    <path fill="#HAIR" d="M163 99c-1-19 7-35 24-47 14-10 33-13 54-17 26-5 52-9 72 1 25 12 37 36 35 63l-5 37-10-25-4-25c-13-9-18-17-25-25-8 21-27 33-51 37-27 5-46-4-58-19-11 10-19 29-27 55z"/>
+    <path d="M195 66c13 14 31 19 51 14 23-5 40-18 47-33m-87 11c13 13 33 13 53 4 13-6 23-13 28-21m19 4c13 7 21 19 27 33" fill="none" stroke="#HIGHLIGHTS" stroke-width="3.4" stroke-linecap="round" opacity=".56"/>
+  </g>
+</svg>
