@@ -1,0 +1,17 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="1930gk-wool" x2="0" y2="1">
+      <stop stop-color="#80875a"/>
+      <stop offset="1" stop-color="#596140"/>
+    </linearGradient>
+    <pattern id="1930gk-stitch" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M1 1l1 2" stroke="#333b28" stroke-opacity=".16" fill="none"/>
+    </pattern>
+    <path id="1930gk-silhouette" d="M212 313H300L399 335a60 60 0 0 1 47 58v119H65V393a60 60 0 0 1 48-58z"/>
+  </defs>
+  <g id="shirt">
+    <use href="#1930gk-silhouette" fill="url(#1930gk-wool)"/>
+    <use href="#1930gk-silhouette" fill="url(#1930gk-stitch)"/>
+    <path d="M131 512v-54m248 54v-54" stroke="#444b31" stroke-opacity=".45" fill="none"/>
+  </g>
+</svg>

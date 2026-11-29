@@ -126,6 +126,7 @@ export const AVATAR_KIT_OPTIONS = [
   { value: '1960', label: '1957-62 Home' },
   { value: '1960gk', label: '1960s GK' },
   { value: '1930', label: '1930s Home' },
+  { value: '1930gk', label: '1930s GK' },
   { value: 'gk', label: 'GK' },
   { value: 'suit', label: 'Suit option 1' },
   { value: 'suit2', label: 'Suit option 2' },

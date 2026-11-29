@@ -1,0 +1,6 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <g id="collar">
+    <path d="M210 300q45 16 90 0l7 42q-51 33-102 0z" fill="#5d6544" stroke="#4d5539" stroke-width="2"/>
+    <path d="M211 307q44 16 88 0m-89 7q45 17 90 0m-92 8q47 18 94 0m-95 7q48 23 96 0m-97 7q49 27 98 0m-99 6q50 30 100 0" fill="none" stroke="#8a9164" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+</svg>
