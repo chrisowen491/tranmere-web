@@ -29,4 +29,6 @@
   <g id="sponsor">
     <use href="#wirral" fill="#f8f2df"/>
   </g>
+  <use href="#football-league-badge"/>
+  <use href="#football-league-badge" x="-335"/>
 </svg>

@@ -23,4 +23,6 @@
   <use id="svg_8" href="#enkay" style="--symbol: #fff;"/>
   <use id="svg_9" href="#full-crest"/>
   <use id="svg_10" fill="#fff" href="#wirral"/>
+  <use href="#football-league-badge"/>
+  <use href="#football-league-badge" x="-335"/>
 </svg>

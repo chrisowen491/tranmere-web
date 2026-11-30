@@ -24,4 +24,6 @@
   </g>
   
   <use href="#full-crest" />
+  <use href="#football-league-badge"/>
+  <use href="#football-league-badge" x="-335"/>
 </svg>

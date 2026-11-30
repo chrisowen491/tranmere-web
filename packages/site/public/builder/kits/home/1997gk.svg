@@ -28,4 +28,6 @@
   <g id="kitmaker"><use href="#mizuno" fill="#fff" x="73" y="-16"/></g>
   <g id="tranmere-crest"><use href="#simple-crest" x="-75" y="20"/></g>
   <g id="sponsor"><use href="#wirral" fill="#fff"/></g>
+  <use href="#nationwide-football-league-badge"/>
+  <use href="#nationwide-football-league-badge" x="-317"/>
 </svg>

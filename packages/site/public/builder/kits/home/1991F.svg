@@ -13,5 +13,6 @@
     <use href="#ens"  y="-5" />
     <use href="#full-crest" />
     <use href="#wirral" fill="#00bf00" />
-
+    <use href="#football-league-badge"/>
+    <use href="#football-league-badge" x="-335"/>
 </svg>

@@ -24,5 +24,6 @@
    <path stroke="#ffffff" id="svg_43" stroke-width="2" fill="#1a2221" d="m158,382.87019l34.96372,0l0,22.16231l-34.96372,0l0,-22.16231z"/>
    <text stroke="null" transform="matrix(0.856565 0 0 0.86112 23.2354 54.2654)" id="svg_44" text-anchor="middle" font-weight="900" font-style="italic" font-size="22" font-family="Arial Black, Arial, sans-serif" fill="#ffffff" y="403" x="175">RS</text>
   </g>
-
+  <use href="#football-league-badge"/>
+  <use href="#football-league-badge" x="-335"/>
 </svg>

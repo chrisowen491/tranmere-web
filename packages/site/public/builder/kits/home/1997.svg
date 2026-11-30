@@ -7,4 +7,6 @@
     <use href="#mizuno" fill="#1c6ac1" />
     <use href="#wirral" fill="#1c6ac1" />
     <use id="svg_10" href="#simple-crest" style="--crest-dark: #1c6ac1;"/>
+  <use href="#nationwide-football-league-badge"/>
+  <use href="#nationwide-football-league-badge" x="-317"/>
 </svg>

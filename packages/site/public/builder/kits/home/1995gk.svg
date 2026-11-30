@@ -29,4 +29,8 @@
    
   <use href="#mizuno" fill="#fff" x="73" y="-12" />
   <use x="-90" y="21"  href="#full-crest" />
+
+
+  <use href="#nationwide-football-league-badge"/>
+  <use href="#nationwide-football-league-badge" x="-317"/>
 </svg>
