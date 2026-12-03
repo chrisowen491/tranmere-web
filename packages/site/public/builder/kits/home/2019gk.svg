@@ -38,4 +38,6 @@
   <g id="sponsor">
     <use href="#essar" fill="#15151c"/>
   </g>
+    <use href="#sky-bet-efl-league-one-badge"/>
+    <use href="#sky-bet-efl-league-one-badge" x="-324"/>
 </svg>

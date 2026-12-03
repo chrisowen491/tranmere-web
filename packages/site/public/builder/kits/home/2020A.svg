@@ -14,4 +14,6 @@
         <path fill="#0000ff" stroke="#0000ff" stroke-width="0" stroke-opacity="null" fill-opacity="null" d="m183.35295,318.58818l3.41173,8.82353l-90.58823,12.94118l87.1765,-21.76471z" id="svg_32"/>
         <path stroke="#0000ff" fill="#0000ff" stroke-width="0" stroke-opacity="null" fill-opacity="null" d="m330.36607,319.9444l-3.44972,8.82353l91.59695,12.94118l-88.14722,-21.76471l-0.00001,0z" id="svg_44" transform="rotate(1.2250925302505493 372.714843750001,330.8267517089844) "/>        
     </g>
+    <use href="#sky-bet-efl-league-two-badge"/>
+    <use href="#sky-bet-efl-league-two-badge" x="-324"/>
 </svg>    

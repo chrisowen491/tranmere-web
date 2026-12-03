@@ -23,4 +23,6 @@
     <path fill="#e51937" fill-rule="nonzero" d="m-355.61302,-329.71817l10.861,0c1.28,0 2.321,-0.999 2.321,-2.278l0,-0.144c0,-1.285 -1.041,-2.323 -2.321,-2.323l-10.861,0c-1.281,0 -2.32,1.038 -2.32,2.323l0,0.159c0,1.282 1.039,2.263 2.32,2.263" id="path10118"/>
    </g>
   </g>
+    <use href="#npower-football-league-badge"/>
+    <use href="#npower-football-league-badge" x="-328"/>
 </svg>

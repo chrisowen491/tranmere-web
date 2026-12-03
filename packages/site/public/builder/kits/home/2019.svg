@@ -14,4 +14,6 @@
   <g stroke="null" id="right-sleeve">
    <path stroke="null" id="svg_7" fill="#0000ff" d="m379.30297,439.67353l65.40171,0l0,39.01909l-65.40171,0l0,-39.01909z"/>
   </g>
+    <use href="#sky-bet-efl-league-one-badge"/>
+    <use href="#sky-bet-efl-league-one-badge" x="-324"/>
 </svg>

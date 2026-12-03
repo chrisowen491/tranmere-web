@@ -27,4 +27,6 @@
         <path d="m300,310l-88,0l-23.78,5.212c2.673,35.067 32.04,62.788 67.78,62.788s65.107,-27.721 67.78,-62.788l-23.78,-5.212z" fill="#ffffff"/>
     </g>   
 
+    <use href="#nationwide-oval-football-league-badge"/>
+    <use href="#nationwide-oval-football-league-badge" x="-320"/>
 </svg>

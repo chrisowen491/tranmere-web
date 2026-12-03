@@ -32,4 +32,6 @@
       <path d="m383 456-18-11-11 67h27z"/>
 
   </g>
+    <use href="#npower-football-league-badge"/>
+    <use href="#npower-football-league-badge" x="-328"/>
 </svg>

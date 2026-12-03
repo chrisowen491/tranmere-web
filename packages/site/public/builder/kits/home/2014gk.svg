@@ -41,4 +41,6 @@
   <line fill="none" stroke="#000000" stroke-width="null" stroke-dasharray="null" fill-opacity="null" opacity="undefined" x1="371.5" y1="452.5" x2="372.5" y2="518.5" id="svg_29" stroke-linejoin="null" stroke-linecap="null"/>
   <line fill="none" stroke="#000000" stroke-width="null" stroke-dasharray="null" fill-opacity="null" opacity="undefined" x1="139.5" y1="454.5" x2="140.5" y2="520.5" id="svg_37" stroke-linejoin="null" stroke-linecap="null"/>
  </g>
+ <use href="#sky-bet-football-league-badge"/>
+ <use href="#sky-bet-football-league-badge" x="-328"/>
 </svg>

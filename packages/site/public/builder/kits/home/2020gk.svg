@@ -13,4 +13,6 @@
     <g>
         <path d="m379.25968,478.84762l66,0l0,33l-66,0l0,-33z" fill="#SKIN" />
     </g>
+    <use href="#sky-bet-efl-league-two-badge"/>
+    <use href="#sky-bet-efl-league-two-badge" x="-324"/>
 </svg>    

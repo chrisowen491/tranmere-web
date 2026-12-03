@@ -14,4 +14,6 @@
     <use href="#simple-crest" /> 
     <use href="#vandanel" style="--symbol: #0061ff" />
 
+    <use href="#coca-cola-football-league-badge"/>
+    <use href="#coca-cola-football-league-badge" x="-332"/>
 </svg>

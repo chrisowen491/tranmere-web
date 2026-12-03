@@ -19,4 +19,6 @@
     <use href="#wirral" fill="#000" />
     <use href="#simple-crest" /> 
     <use href="#vandanel" style="--symbol: #fff" />
+    <use href="#coca-cola-football-league-badge"/>
+    <use href="#coca-cola-football-league-badge" x="-332"/>
 </svg>

@@ -46,4 +46,6 @@
     <path transform="rotate(-114.98342895507812 142.15267944335938,358.71990966796875) " fill="#0000ff" stroke-width="0" stroke-opacity="null" fill-opacity="null" d="m170.31145,375.88185l2.29382,-13.91508l-60.90519,-20.40878l58.61137,34.32386z" stroke="#0000ff" id="svg_22"/>
     <use href="#wirral" fill="#0000ff" />
     <use href="#simple-crest" />  
+    <use href="#npower-football-league-badge"/>
+    <use href="#npower-football-league-badge" x="-328"/>
 </svg>

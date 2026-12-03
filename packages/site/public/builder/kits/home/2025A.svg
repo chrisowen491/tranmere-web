@@ -46,4 +46,6 @@
         <line fill="none" stroke-width="2" x1="65" y1="475.45313" x2="131" y2="475.45313"  stroke="#fff"/>
         <line fill="none" stroke-width="2" x1="380" y1="475.45313" x2="446" y2="475.45313"  stroke="#fff"/>
     </g>
+    <use href="#sky-bet-efl-league-two-badge"/>
+    <use href="#sky-bet-efl-league-two-badge" x="-324"/>
 </svg>

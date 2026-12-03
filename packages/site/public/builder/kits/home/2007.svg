@@ -10,4 +10,6 @@
  
   <use x="-78" y="21"  href="#simple-crest" />
    <use href="#wirral" fill="#0000ff" />
+    <use href="#coca-cola-football-league-badge"/>
+    <use href="#coca-cola-football-league-badge" x="-332"/>
 </svg>

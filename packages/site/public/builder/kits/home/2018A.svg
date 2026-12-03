@@ -18,4 +18,6 @@
     <use href="#crest-letters" fill="#fff" />
     <use href="#bandm" style="--logo-dark: #fff; --logo-darker: #1A43BF; --logo-light: #fff; --logo-middle: #fff"/> 
     
+    <use href="#sky-bet-efl-league-two-badge"/>
+    <use href="#sky-bet-efl-league-two-badge" x="-324"/>
 </svg>

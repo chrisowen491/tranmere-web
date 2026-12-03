@@ -17,4 +17,6 @@
     <use href="#simple-crest" y="15" />   
     <rect stroke="#0000ff" height="14" width="49" y="400.45313" x="145" fill="#ffffff"/>
     <text transform="matrix(0.6141696925352491,0,0,0.420050089143082,114.64334244954017,317.31065429454594) " xml:space="preserve" text-anchor="start" font-family="Arvo, sans-serif" font-size="20" y="221.64049" x="57" stroke-width="0" fill="#0000ff">carbrini</text>
+    <use href="#vanarama-national-league-badge"/>
+    <use href="#vanarama-national-league-badge" x="-326"/>
 </svg>

@@ -30,4 +30,6 @@
    <path transform="rotate(-95.7208 351.787 423.444)" stroke="#000" d="m251.24042,443.98834c0,0 201.09255,0 201.09255,-41.08904" fill="none" stroke-width="6px" id="svg_47"/>
   </g>
 
+    <use href="#nationwide-oval-football-league-badge"/>
+    <use href="#nationwide-oval-football-league-badge" x="-320"/>
 </svg>

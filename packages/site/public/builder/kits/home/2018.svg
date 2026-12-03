@@ -23,4 +23,6 @@
         <rect id="svg_24" height="21.54386" width="68.08997" y="458.02906" x="63.82454" stroke-opacity="null" stroke-width="0" fill="#0000ff" stroke="#0000ff"/>
         <rect id="svg_25" height="21.54386" width="67.09259" y="458.15187" x="378.92495" stroke-opacity="null" stroke-width="0" fill="#0000ff" stroke="#0000ff"/>
     </g>
+    <use href="#sky-bet-efl-league-two-badge"/>
+    <use href="#sky-bet-efl-league-two-badge" x="-324"/>
 </svg>

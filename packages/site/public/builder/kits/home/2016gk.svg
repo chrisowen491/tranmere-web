@@ -22,4 +22,6 @@
     <g>
         <path d="m379.25968,478.84762l66,0l0,33l-66,0l0,-33z" fill="#SKIN" />
     </g>
+    <use href="#vanarama-national-league-badge"/>
+    <use href="#vanarama-national-league-badge" x="-326"/>
 </svg>

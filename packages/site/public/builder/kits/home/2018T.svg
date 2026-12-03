@@ -17,4 +17,6 @@
         <rect stroke="#fff" fill="#fff" stroke-width="0" stroke-opacity="null" x="63.82454" y="458.02906" width="68.08997" height="21.54386"/>
         <rect stroke="#fff" fill="#fff" stroke-width="0" stroke-opacity="null" x="378.92495" y="458.15187" width="67.09259" height="21.54386"/>
     </g>
+    <use href="#sky-bet-efl-league-two-badge"/>
+    <use href="#sky-bet-efl-league-two-badge" x="-324"/>
 </svg>

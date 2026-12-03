@@ -34,4 +34,6 @@
     <use href="#puma" fill="#0000ff" /> 
     <use href="#simple-crest" y="15"  />
     <use href="#bandm"/> 
+    <use href="#vanarama-national-league-badge"/>
+    <use href="#vanarama-national-league-badge" x="-326"/>
 </svg>

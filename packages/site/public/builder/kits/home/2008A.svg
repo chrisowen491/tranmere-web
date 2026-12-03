@@ -26,4 +26,6 @@
         <text fill="#0000ff" stroke-width="0" stroke-opacity="null" x="165" y="371.45313" id="svg_30" font-size="8" font-family="Helvetica, Arial, sans-serif" text-anchor="start" font-style="italic" stroke="#ffffff">Vandanel</text>
     </g>
    <use href="#wirral" fill="#ffffff" />
+    <use href="#coca-cola-football-league-badge"/>
+    <use href="#coca-cola-football-league-badge" x="-332"/>
 </svg>

@@ -20,4 +20,6 @@
     <use href="#simple-crest" y="15" />   
     <rect id="svg_40" fill="none" x="161" y="396.45313" width="49" height="14" stroke="#0000ff"/>
     <text id="svg_41" fill="#0000ff" stroke-width="0" x="83.05143" y="212.11782" font-size="20" font-family="Arvo, sans-serif" text-anchor="start" xml:space="preserve" transform="matrix(0.61417 0 0 0.42005 114.643 317.311)">carbrini</text>
+    <use href="#sky-bet-football-league-badge"/>
+    <use href="#sky-bet-football-league-badge" x="-328"/>
 </svg>

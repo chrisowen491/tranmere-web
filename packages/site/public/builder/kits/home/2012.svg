@@ -40,4 +40,6 @@
    <rect id="svg_29" height="21.54386" width="67.09259" y="458.15187" x="378.92495" stroke-opacity="null" stroke-width="0" fill="#0000ff" stroke="#0000ff"/>
   </g>
  </g>
+    <use href="#npower-football-league-badge"/>
+    <use href="#npower-football-league-badge" x="-328"/>
 </svg>

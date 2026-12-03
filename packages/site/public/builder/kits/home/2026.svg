@@ -51,4 +51,6 @@
     <text x="256" y="425" fill="#22a9c2" stroke="#fff" stroke-width="3" paint-order="stroke" font-size="42" font-weight="800" letter-spacing="-3">SURE</text>
     <text x="256" y="448" fill="#178c7f" stroke="#fff" stroke-width="2" paint-order="stroke" font-size="18" font-weight="700" letter-spacing=".5">SOLUTIONS</text>
   </g>
+    <use href="#sky-bet-efl-league-two-badge"/>
+    <use href="#sky-bet-efl-league-two-badge" x="-324"/>
 </svg>

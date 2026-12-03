@@ -17,4 +17,6 @@
   <line id="svg_18" transform="rotate(-5.19442892074585 136.99999999999895,469.4531249999997) " stroke="#bebed0" y2="502.45313" x2="137" y1="436.45312" x1="137" stroke-width="6" fill="none"/>
   <line id="svg_19" transform="rotate(5.079607963562012 370.9999999999993,469.45312500000034) " stroke="#bebed0" y2="502.45313" x2="371" y1="436.45312" x1="371" stroke-width="6" fill="none"/>
     <use href="#wirral" fill="#fff" />
+    <use href="#coca-cola-football-league-badge"/>
+    <use href="#coca-cola-football-league-badge" x="-332"/>
 </svg>

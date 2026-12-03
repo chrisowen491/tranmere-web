@@ -14,4 +14,6 @@
     </g>
     <use  href="#simple-crest" style="--crest-light: #ffd107; --crest-dark: #000;"/>
     <use href="#wirral" fill="#000" />
+    <use href="#nationwide-oval-football-league-badge"/>
+    <use href="#nationwide-oval-football-league-badge" x="-320"/>
 </svg>

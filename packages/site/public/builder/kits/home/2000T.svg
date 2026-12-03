@@ -26,4 +26,6 @@
   <use transform="matrix(0.819522 0 0 0.920925 46.9461 42.1116)" x="0" y="0" stroke="null" id="svg_72" fill="#07388d" href="#wirral"/>
   <use href="#simple-crest"/>
 
+    <use href="#nationwide-oval-football-league-badge"/>
+    <use href="#nationwide-oval-football-league-badge" x="-320"/>
 </svg>

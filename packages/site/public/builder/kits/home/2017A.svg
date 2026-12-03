@@ -39,4 +39,6 @@
     <use href="#crest-letters" fill="#f8d421" />
     <use href="#bandm" style="--logo-dark: #f8d421; --logo-darker: #7A0E1F; --logo-light: #f8d421; --logo-middle: #f8d421"/>
 
+    <use href="#vanarama-national-league-badge"/>
+    <use href="#vanarama-national-league-badge" x="-326"/>
 </svg>

@@ -36,4 +36,6 @@
     <line fill="none" stroke-width="2" x1="380" y1="475.45313" x2="446" y2="475.45313"  stroke="#0f2768"/>
   </g>
  </g>
+    <use href="#nationwide-oval-football-league-badge"/>
+    <use href="#nationwide-oval-football-league-badge" x="-320"/>
 </svg>

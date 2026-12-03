@@ -18,4 +18,6 @@
     <use href="#puma" fill="#fff" /> 
     <use  href="#simple-crest" style="--crest-dark: #ffffff; --crest-light: #007f3f" y="15"/>
     <use href="#bandm" style="--logo-dark: #fff; --logo-darker: #007f3f; --logo-light: #fff; --logo-middle: #fff"/> 
+    <use href="#vanarama-national-league-badge"/>
+    <use href="#vanarama-national-league-badge" x="-326"/>
 </svg>

@@ -24,4 +24,6 @@
   <g id="sponsor">
    <use id="svg_10" fill="#15202a" href="#wirral"/>
   </g>
+    <use href="#nationwide-oval-football-league-badge"/>
+    <use href="#nationwide-oval-football-league-badge" x="-320"/>
 </svg>
