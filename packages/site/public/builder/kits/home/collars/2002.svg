@@ -1,12 +1,7 @@
 <svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
-
   <g id="collar">
-    <path d="M204 313c8 23 25 45 52 54 27-9 44-31 52-54l-13-3c-7 18-20 36-39 43-19-7-32-25-39-43z" fill="#fff"/>
-    <path d="M215 312c8 18 20 34 41 42 21-8 33-24 41-42" fill="none" stroke="#0000bf" stroke-width="4"/>
+    <path d="M204 312 212 307c6 15 27 34 44 45 17-11 38-30 44-45l8 5c-6 22-31 42-52 58-21-16-46-36-52-58Z" fill="#f3f7f8" stroke="#d2dce1" stroke-width=".8"/>
+    <path d="M212 308c6 15 27 33 44 44 17-11 38-29 44-44" fill="none" stroke="#141b35" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M256 353v16" stroke="#cbd5da" stroke-width=".8"/>
   </g>
-  
-  <g id="piping">
-    <path d="m26,426c0,0 300,0 300,100" fill="none" stroke="#0000bf" stroke-width="2px" id="svg_44" transform="rotate(-94.04907989501953 175.99999999999994,475.99999999999994) "/>
-    <path stroke="#0000bf" transform="rotate(-86.4300308227539 334.2215576171875,477.69317626953125) " id="svg_47" stroke-width="2px" fill="none" d="m184.22155,531.17301c0,0 300,0 300,-106.95969"/>
-  </g>
-</svg>  
+</svg>

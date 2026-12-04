@@ -42,7 +42,10 @@ export async function GET(
   ]);
 
 
-  const armOpacity = data.kit.includes('gk') || data.kit.includes('suit') ? "0.0" : "1.0"
+  const armOpacity =
+    data.kit.includes("gk") || data.kit.includes("suit") || data.kit === "2002"
+      ? "0.0"
+      : "1.0";
 
   let svg = `${start}${defs}${background}${hairBg}${kit}${body}${hair}${features}${collar}${end}`;
 

@@ -1,24 +1,78 @@
 <svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
-    <g id="shirt">
-        <g id="chest">
-            <path fill="#ffffff" d="m255.74181,313.00899l44,0l98.846,21.665c27.533,6.035 47.154,30.421 47.154,58.609l0,85.726l-66,0l0,33l-124,0l-124,0l0,-33l-66,0l0,-85.726c0,-28.187 19.621,-52.574 47.154,-58.609l98.846,-21.665l44,0z"/>
-        </g>
-        <g id="left-sleeve">
-            <path d="m131.9286,479.52537l-66,0l0,-20l66,0l0,20z" fill="#ffffff"/>
-        </g>
-        <g id="right-sleeve">
-            <path fill="#ffffff" d="m379.92691,458.49199l66,0l0,20l-66,0l0,-20z"/>
-        </g>
-    </g>
+  <defs>
+    <path id="kit-2002-silhouette" d="M211.742 313.009h88l98.846 21.665c27.533 6.035 47.154 30.421 47.154 58.609V512h-380V393.283c0-28.188 19.621-52.574 47.154-58.609Z"/>
+    <clipPath id="kit-2002-shirt-clip"><use href="#kit-2002-silhouette"/></clipPath>
+    <pattern id="kit-2002-knit" width="3" height="2.5" patternUnits="userSpaceOnUse">
+      <path d="M0 .5h3" stroke="#9faebd" stroke-opacity=".12" stroke-width=".45"/>
+    </pattern>
+  </defs>
 
-    <g id="stripe">
-        <line stroke="#0000bf" fill="none" stroke-width="20" stroke-dasharray="null" stroke-opacity="null" fill-opacity="null" opacity="undefined" x1="336.07447" y1="368.31916" x2="336.07447" y2="517" id="svg_51" stroke-linejoin="null" stroke-linecap="null"/>
-        <path stroke="null" transform="rotate(-89.08604431152344 337.38153076171875,356.1496276855469) " id="svg_52" d="m322.45666,344.9896l0,22.32007l29.84973,-22.32007l-29.84973,0z" opacity="undefined" stroke-dasharray="null" stroke-width="0" fill="#0000bf"/>
+  <g id="shirt" clip-path="url(#kit-2002-shirt-clip)">
+    <use href="#kit-2002-silhouette" fill="#f7fafb"/>
+    <path d="M224 324h64c50 22 71 65 77 126l7 62H140l7-62c6-61 26-104 74-125Z" fill="#fdfefe"/>
+    <path d="M224 324h64c50 22 71 65 77 126l7 62H140l7-62c6-61 26-104 74-125Z" fill="url(#kit-2002-knit)"/>
+    <path d="M316 339l11 10 6 163h-9l-5-111Z" fill="#121d91"/>
+    <path d="M224 324c-50 22-71 65-77 126l-7 62M288 324c50 22 71 65 77 126l7 62" fill="none" stroke="#141b35" stroke-width="2.7"/>
+    <path d="M132 449l-2 63m249-63 2 63" fill="none" stroke="#d4dce0" stroke-width=".8"/>
+
+  </g>
+
+  <g id="kitmaker" transform="translate(172 380)" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-label="Xara">
+    <path d="M0 0l7 7m0-7L0 7m10 0 4-7 4 7m-6-2h4m5 2V0h4c3 0 3 4 0 4h-4m3 0 4 3m2 0 4-7 4 7m-6-2h4" stroke="#141b35" stroke-width="2.4"/>
+    <path d="M0 0l7 7m0-7L0 7m10 0 4-7 4 7m-6-2h4m5 2V0h4c3 0 3 4 0 4h-4m3 0 4 3m2 0 4-7 4 7m-6-2h4" stroke="#fff" stroke-width=".65"/>
+  </g>
+
+  <g id="tranmere-crest">
+    <path d="M305 368q10 2 18-2 8 4 18 2l1 19c0 12-8 14-19 19-11-5-19-7-19-19Z" fill="#f7fafb" stroke="#141b35" stroke-width="2.8" stroke-linejoin="round"/>
+    <g transform="translate(307.75 369) scale(.061)">
+      <defs>
+          <path id="kit-2002-crest-lion" d="M80 135l16-16-9-15-17 3-9-13 9-10-8-13 12-4 11 13 10 4 11-13-9-6 12-12 15 2 4-10 14 6 13-1 4 12-5 9 10 13-5 16 8 15-7 24 13 16 18 6-3 12-13 6-18-3-6 16-17-1-3-11 14-11-22-19-15 9-18-3-13 10-14-6 5-10 14-9 1-14-13-6-12 9-12-3 4-12z"/>
+      </defs>
+      <path d="M60 18h380v320L250 435 60 338z" fill="#1d387b" stroke="#f7fafb" style="fill:var(--crest-dark,#1d387b);stroke:var(--crest-light,#f7fafb)" stroke-width="4"/>
+      <g fill="#f7fafb" style="fill:var(--crest-light,#f7fafb)">
+          <path d="M74 32h148v151H74zM277 222h151v109l-151 79z"/>
+          <path d="M280 28h150v152H280zm4 4v144h142V32zM68 222h155v190L68 333zm5 5v103l145 74V227z" fill-rule="evenodd"/>
+          <path d="M245 140V76c-26-9-17-48 6-47 17 1 24 16 15 28l-9-5c4-8 1-14-7-14-12 0-14 22 5 28v74zm-1 130h14v122l-7 19-7-19z"/>
+          <path d="M110 184c-12 3-16 9-13 17 6 18 52 18 59 0 3-8-2-14-13-17l-4 7c7 3 9 6 4 10-7 5-25 5-32 0-5-4-3-7 4-10zm243 0c-12 3-16 9-13 17 6 18 52 18 59 0 3-8-2-14-13-17l-4 7c7 3 9 6 4 10-7 5-25 5-32 0-5-4-3-7 4-10z"/>
+          <path d="M342 146l5-20-14-11 4-5 15 10 6-15 6 3-4 16 9 1-9 8 1 13z"/>
+          <path d="M348 115c-8 6-21-2-22-9-12-1-20-11-12-19-7-10 3-17 15-17-2-12 10-17 18-13 7-10 21-10 28-1 12-3 25 6 23 16 12 3 14 14 3 20 2 11-8 17-19 16-6 11-17 10-23 4-4 5-8 5-11 3z"/>
+          <path d="M134 240c-6 26 19 32 33 13 9-11 22-10 31-1-27-3-28 22-11 28 11 4 18 12 17 24-10-15-28-12-23 3 8 20-1 32-17 33 13-15 0-27-16-18-14 9-31 7-42-3 18-2 22-17 8-23-14-7-23-19-19-31 9 18 25 14 25 1-1-12 4-21 14-26z"/>
+      </g>
+      <g fill="#1d387b" style="fill:var(--crest-dark,#1d387b)">
+          <use href="#kit-2002-crest-lion" transform="translate(37 13) scale(.82)"/>
+          <path d="M169 144c28-8 4-32 24-47 6-4 10-14 6-25 12 7 12 19 6 27 13-2 16 10 7 16l-5-7c-16 5 7 31-23 45z"/>
+          <use href="#kit-2002-crest-lion" transform="translate(286 213) scale(.53 .43)"/>
+          <use href="#kit-2002-crest-lion" transform="translate(243 272) scale(.53 .43)"/>
+          <path d="M375 258c10-6 16-1 13 4-3 6-15 5-18-1-6-9 2-18 13-18 7 0 11-4 9-7-2-4-8-2-8 1l-5-1c1-10 15-11 19-3 4 8-4 16-15 15-8-1-12 6-8 10zm-42 59c10-6 16-1 13 4-3 6-15 5-18-1-6-9 2-18 13-18 7 0 11-4 9-7-2-4-8-2-8 1l-5-1c1-10 15-11 19-3 4 8-4 16-15 15-8-1-12 6-8 10z"/>
+      </g>
+      <circle cx="250" cy="205" r="72" fill="#1d387b" stroke="#f7fafb" style="fill:var(--crest-dark,#1d387b);stroke:var(--crest-light,#f7fafb)" stroke-width="4"/>
+      <circle cx="250" cy="205" r="63" fill="#f7fafb" style="fill:var(--crest-light,#f7fafb)"/>
+      <path d="M197 181q8 12 30 13m-26-18q15-26 44-33m-34 20 12 10m0-21 12 11m0-20 12 10m-56 78q20 7 49 5l5 24m24-75q16-7 29 1l9-15m-9 15q12 24 4 50" fill="none" stroke="#1d387b" style="stroke:var(--crest-dark,#1d387b)" stroke-linecap="round" stroke-width="4"/>
+      <path d="M8 403l30-7q3-20 17-36c31 42 64 49 116 67 36 13 56 43 79 43s43-30 79-43c52-18 85-25 116-67q14 16 17 36l30 7c-24 43-76 66-156 91-40 12-65 46-86 46s-46-34-86-46C84 469 32 446 8 403z" fill="#f7fafb" stroke="#1d387b" style="fill:var(--crest-light,#f7fafb);stroke:var(--crest-dark,#1d387b)" stroke-width="4"/>
+      <path d="M15 406l27-7q4-19 13-32c32 39 68 47 118 65 36 13 55 43 77 43s41-30 77-43c50-18 86-26 118-65q9 13 13 32l27 7c-25 40-78 62-151 84-39 12-64 44-84 44s-45-32-84-44C93 468 40 446 15 406z" fill="none" stroke="#1d387b" style="stroke:var(--crest-dark,#1d387b)" stroke-width="4"/>
+      <g fill="#1d387b" style="fill:var(--crest-dark,#1d387b)" font-family="Arial, sans-serif" font-size="32" font-weight="900" text-anchor="middle">
+          <text transform="translate(53 416) rotate(43)">T</text>
+          <text transform="translate(73 431) rotate(36)">R</text>
+          <text transform="translate(97 445) rotate(28)">A</text>
+          <text transform="translate(123 457) rotate(24)">N</text>
+          <text transform="translate(153 468) rotate(22)">M</text>
+          <text transform="translate(183 481) rotate(28)">E</text>
+          <text transform="translate(209 498) rotate(34)">R</text>
+          <text transform="translate(235 516) rotate(31)">E</text>
+          <text transform="translate(270 516) rotate(-32)">R</text>
+          <text transform="translate(299 496) rotate(-32)">O</text>
+          <text transform="translate(328 481) rotate(-23)">V</text>
+          <text transform="translate(355 471) rotate(-20)">E</text>
+          <text transform="translate(382 460) rotate(-25)">R</text>
+          <text transform="translate(410 446) rotate(-31)">S</text>
+      </g>
     </g>
-    
-    <use href="#xara" fill="#0000bf" />
-    <use x="5" y="0"  href="#simple-crest" style="--crest-light: #fff; --crest-dark: #0000bf;"/>
-    <use href="#wirral" fill="#0000bf" x="-15" />
-    <use href="#nationwide-oval-football-league-badge"/>
-    <use href="#nationwide-oval-football-league-badge" x="-320"/>
-</svg>  
+  </g>
+
+  <g id="sponsor">
+    <use href="#wirral" transform="translate(90 108) scale(.65 .66)" fill="#141b35" y="10"/>
+  </g>
+
+  <use href="#nationwide-oval-football-league-badge"/>
+  <use href="#nationwide-oval-football-league-badge" x="-320"/>
+</svg>

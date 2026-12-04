@@ -27,7 +27,11 @@
     <line fill="none" stroke-width="8" x1="380" y1="475.45313" x2="446" y2="475.45313"  stroke="#fff"/>
   </g>
 
-  <use href="#xara" fill="#fff"/>
+  <g id="kitmaker" transform="translate(172 380)" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-label="Xara">
+    <path d="M0 0l7 7m0-7L0 7m10 0 4-7 4 7m-6-2h4m5 2V0h4c3 0 3 4 0 4h-4m3 0 4 3m2 0 4-7 4 7m-6-2h4" stroke="#141b35" stroke-width="2.4"/>
+    <path d="M0 0l7 7m0-7L0 7m10 0 4-7 4 7m-6-2h4m5 2V0h4c3 0 3 4 0 4h-4m3 0 4 3m2 0 4-7 4 7m-6-2h4" stroke="#fff" stroke-width=".65"/>
+  </g>
+  
   <use href="#simple-crest" />
   <use href="#wirral" fill="#fff" />
     <use href="#nationwide-oval-football-league-badge"/>
