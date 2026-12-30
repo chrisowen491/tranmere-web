@@ -11,11 +11,11 @@
   "author": "Chris Owen",
   "license": "GPL-3.0-only",
   "dependencies": {
-    "@contentful/rich-text-types": "^17.0.0",
-    "@types/node": "^26.6.6"
+    "@contentful/rich-text-types": "^17.3.0",
+    "@types/node": "^26.6.12"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.163",
-    "prettier": "3.10.1"
+    "@types/aws-lambda": "^8.10.165",
+    "prettier": "3.10.3"
   }
 }
